@@ -12,6 +12,13 @@ The contributions of data-efficient ViT are welcomed.
 
 ### 2. Paper List
 
++ **Zero-shot World Models Are Developmentally Efficient Learners**
+
+  [[arxiv](https://arxiv.org/abs/2604.10333)], [[code](https://github.com/awwkl/ZWM)], [2026]
+  > TLDR: A Vision Transformer trained to predict masked video patches can track points, estimate depth and segment objects without task-specific training.
+  >
+  > Single-Child BabyZWM learns from 132 hours of first-person video recorded by one child.
+
 + **Data-Efficient Multi-Scale Fusion Vision Transformer**
 
   [[link](https://www.sciencedirect.com/science/article/pii/S0031320324010562 )], [[code](https://github.com/visresearch/dems)], [2025]
